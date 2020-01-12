@@ -1,8 +1,8 @@
-Was ist ein Spundomat?
+**Was ist ein Spundomat?**
 
-Das Projekt Spundomat ist im Forum für Hobbybrauer entstanden. Alle Informationen aus diesem Repository und diesem Wiki können falsch sein. Jegliche Haftung wird ausgeschlossen. Verwendung auf eigene Gefahr.
+Das Projekt Spundomat ist im Forum für Hobbybrauer entstanden. Alle Informationen aus diesem Repository und diesem Wiki können falsch sein. Jegliche Haftung wird ausgeschlossen. Verwendung auf eigene Gefahr. Verlinkte Inhalte sind rein informativ als Hilfestellung und unterliegen den Rechten der jeweiligen Anbieter.
 
-Was ist Spunden?
+**Was ist Spunden?**
 Spunden https://hobbybrauer.de/forum/wiki/doku.php/lagern:spunden
 
 Unter dem Spunden versteht man Bier in einem druckdicht abgeschlossenen Faß oder Gärbehälter 
@@ -17,4 +17,3 @@ Tanktemperatur (bzw. Raumtemperatur wenn nicht temperaturreguliert) richtig eing
 
 Zum Anschließen, Umkonfigurieren, Carbonisieren und leichten Reinigen der CO2-Schäuche eignen 
 sich Pneumatische Schnellkupplungen hervorragend.
-
